@@ -84,11 +84,11 @@ pipeline {
         reportName: 'Playwright HTML Report'
       ])
       publishHTML([
-        allowMissing: true,
+        allowMissing: false,
         alwaysLinkToLastBuild: true,
         keepAll: true,
         reportDir: 'custom-report',
-        reportFiles: '*.html',
+        reportFiles: 'index.html',
         reportName: 'Custom Test Report'
       ])
       emailext(
